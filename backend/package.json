@@ -7,9 +7,10 @@
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "npx tsc"
   },
   "dependencies": {
+    "@prisma/client": "^6.15.0",
     "dotenv": "^17.2.1",
     "express": "^5.1.0"
   },
@@ -20,5 +21,8 @@
     "ts-node": "^10.9.2",
     "tsx": "^4.20.5",
     "typescript": "^5.9.2"
+  },
+  "imports": {
+    "#prisma": "./dist/config/prisma.js"
   }
 }
