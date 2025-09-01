@@ -4,7 +4,7 @@ import {
   getQuizByIdHandler,
   deleteQuizHandler,
   createQuizHandler,
-} from "../controllers/quiz.controller";
+} from "../controllers/quiz.controller.js";
 
 const router = Router();
 

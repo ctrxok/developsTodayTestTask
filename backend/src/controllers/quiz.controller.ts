@@ -18,8 +18,9 @@ async function createQuizHandler(req: Request, res: Response) {
 
 async function getAllQuizzesHandler(req: Request, res: Response) {
   try {
+    req;
     const quizzes = await getAllQuizzes();
-    res.status(200).json(quizzes);
+    res.json(quizzes);
   } catch {
     res.status(500).send({ error: "Failed to get quizzes" });
   }

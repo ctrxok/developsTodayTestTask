@@ -1,0 +1,44 @@
+.craft {
+  width: 90%;
+  min-height: 70dvh;
+  border-radius: 30px;
+  background-color: beige;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  &__button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: lightgreen;
+    cursor: pointer;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 70%;
+  }
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  border: 2px solid gray;
+}
+textarea {
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  border: 2px solid gray;
+  resize: vertical;
+}
+select {
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  border: 2px solid gray;
+  background-color: white;
+  cursor: pointer;
+}

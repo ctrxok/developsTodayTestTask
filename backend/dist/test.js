@@ -23,6 +23,5 @@ import { getAllQuizzes, deleteQuiz } from "./services/quiz.service.js";
 //     },
 //   ],
 // }).then(() => console.log("Quiz created"));
-deleteQuiz(2);
-
+deleteQuiz(1);
 console.log(await getAllQuizzes());
